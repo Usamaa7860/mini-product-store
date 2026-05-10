@@ -1,0 +1,22 @@
+# Dependencies - ye folders upload mat karo
+node_modules/
+*/node_modules/
+
+# Environment variables - SECRET hai, kabhi upload mat karo
+.env
+*/.env
+backend/.env
+frontend/.env
+
+# Build files
+frontend/dist/
+frontend/build/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
